@@ -1,0 +1,52 @@
+title:
+  en: Multi-Tenant Cloud Platform & BLE Beacon Ingestion Engine
+  tr: Çok Kiracılı Bulut Platformu ve BLE Beacon Veri Alım Motoru
+org: Runapy
+period: '2026 — Present'
+order: 1
+featured:
+  en: 15+ serverless microservices · Live on the Apple App Store
+  tr: 15+ sunucusuz mikroservis · Apple App Store’da yayında
+link: https://runapyhub.com
+challenge:
+  en: >-
+    Running clubs needed a reliable, multi-tenant platform uniting mobile check-ins from physical
+    hardware pods, real-time leaderboards, automated event scheduling, and club management — all
+    operating across low-latency serverless infrastructure with strict tenant data isolation.
+  tr: >-
+    Koşu kulüplerinin fiziksel donanım pod’larından gelen mobil check-in’leri, gerçek zamanlı
+    liderlik tablolarını, otomatik etkinlik planlamasını ve kulüp yönetimini tek çatıda toplayan;
+    düşük gecikmeli sunucusuz altyapı ve sıkı kiracı veri izolasyonuna sahip bir platforma ihtiyacı
+    vardı.
+contribution:
+  en: >-
+    Architected and launched Runapy on 15+ serverless microservices using Node.js, Supabase /
+    PostgreSQL with Row-Level Security (RLS), Cloudflare, Vercel, and React Native. Built
+    event-driven ingestion of Bluetooth Low Energy (BLE) beacon check-ins into the API layer, a
+    real-time leaderboard ranking engine, automated club workflows, transactional email pipelines
+    (Resend), and REST / webhook integrations connecting mobile, web, and backend services.
+  tr: >-
+    Runapy’yi Node.js, RLS’li Supabase / PostgreSQL, Cloudflare, Vercel ve React Native kullanarak
+    15+ sunucusuz mikroservis üzerinde tasarlayıp yayına aldım. Donanım pod’larından gelen
+    Bluetooth Low Energy (BLE) beacon check-in’leri için olay güdümlü API alım hattı, gerçek
+    zamanlı liderlik sıralama motoru, otomatik kulüp iş akışları, Resend işlemsel e-posta hatları
+    ve mobil/web/backend arasında REST ve webhook entegrasyonları geliştirdim.
+outcome:
+  en: >-
+    Published Runapy on the Apple App Store with strict multi-tenant PostgreSQL RLS isolation,
+    real-time hardware check-in telemetry, and decoupled serverless services ready to scale across
+    running communities.
+  tr: >-
+    Runapy’yi sıkı çok kiracılı PostgreSQL RLS izolasyonu, gerçek zamanlı donanım check-in
+    telemetrisi ve büyümeye hazır ayrıştırılmış sunucusuz servislerle Apple App Store’da yayına
+    aldım.
+tags:
+  - Node.js
+  - Supabase / PostgreSQL
+  - RLS
+  - Cloudflare
+  - Vercel
+  - React Native
+  - BLE Beacons
+  - Resend
+  - Webhooks

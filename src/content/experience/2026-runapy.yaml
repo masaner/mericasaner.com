@@ -1,0 +1,55 @@
+company: Runapy
+url: https://runapyhub.com
+role:
+  en: Founder & Lead Full-Stack / Cloud Engineer
+  tr: Kurucu ve Baş Full-Stack / Bulut Mühendisi
+employment: founder
+start: 2026-03
+end: null
+location:
+  en: Istanbul, Türkiye
+  tr: İstanbul, Türkiye
+context:
+  en: >-
+    Multi-tenant running club and community platform published on the Apple App Store — serverless
+    microservices, real-time hardware ingestion, and automated club workflows.
+  tr: >-
+    Apple App Store’da yayında olan çok kiracılı koşu kulübü ve topluluk platformu — sunucusuz
+    mikroservisler, gerçek zamanlı donanım veri alımı ve otomatik kulüp iş akışları.
+highlights:
+  - en: >-
+      Architected and launched a multi-tenant platform on 15+ serverless microservices (Node.js,
+      Supabase / PostgreSQL with RLS, Cloudflare, Vercel, React Native) and published it on the
+      Apple App Store.
+    tr: >-
+      15+ sunucusuz mikroservis üzerinde (Node.js, RLS’li Supabase / PostgreSQL, Cloudflare,
+      Vercel, React Native) çok kiracılı bir platform tasarlayıp hayata geçirdim ve Apple App
+      Store’da yayınladım.
+  - en: >-
+      Built real-time, event-driven ingestion of Bluetooth Low Energy (BLE) beacon check-ins from
+      hardware pods into the platform’s API layer.
+    tr: >-
+      Donanım pod’larından gelen Bluetooth Low Energy (BLE) beacon check-in sinyalleri için
+      platformun API katmanına gerçek zamanlı, olay güdümlü veri alım hattı kurdum.
+  - en: >-
+      Engineered a real-time leaderboard ranking engine and automated event-scheduling and
+      club-management workflows.
+    tr: >-
+      Gerçek zamanlı bir liderlik sıralama motoru ile otomatik etkinlik planlama ve kulüp yönetim
+      iş akışları geliştirdim.
+  - en: >-
+      Implemented transactional email pipelines (Resend) and REST / webhook integrations connecting
+      the mobile app, web app, and backend services.
+    tr: >-
+      Mobil uygulama, web uygulaması ve backend servislerini birbirine bağlayan işlemsel e-posta
+      hatları (Resend) ile REST / webhook entegrasyonları geliştirdim.
+tags:
+  - Node.js
+  - Supabase
+  - PostgreSQL (RLS)
+  - Cloudflare
+  - Vercel
+  - React Native
+  - BLE Beacons
+  - Resend
+  - Webhooks

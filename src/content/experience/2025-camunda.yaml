@@ -1,32 +1,45 @@
-company: Camunda Services GmbH
+company: Camunda
 url: https://camunda.com
 role:
-  en: Senior Salesforce Developer
-  tr: Kıdemli Salesforce Geliştirici
+  en: Senior Integration Consultant
+  tr: Kıdemli Entegrasyon Danışmanı
 employment: contract
 start: 2025-08
 end: 2025-12
 location:
-  en: Berlin, Germany (remote)
-  tr: Berlin, Almanya (uzaktan)
+  en: Germany (remote)
+  tr: Almanya (uzaktan)
 context:
   en: Process orchestration software.
   tr: Süreç orkestrasyon yazılımı.
 highlights:
   - en: >-
-      Stabilised and maintained mission-critical enterprise system integrations, ensuring reliable,
-      zero-downtime data synchronisation across core business platforms.
+      Audited and maintained mission-critical enterprise system integrations inside a hardened,
+      high-security virtual-machine environment.
     tr: >-
-      Kritik kurumsal sistem entegrasyonlarını stabilize edip sürdürdüm; temel iş platformları
-      arasında kesintisiz ve güvenilir veri senkronizasyonu sağladım.
+      Sertleştirilmiş, yüksek güvenlikli sanal makine ortamında kritik kurumsal sistem
+      entegrasyonlarını denetleyip sürdürdüm.
   - en: >-
-      Delivered architectural enhancements, bug remediation and schema maintenance for Salesforce
-      applications within a high-security virtual-machine development environment.
+      Stabilized cross-platform data integrations to support reliable, zero-downtime data
+      synchronization across core business platforms.
     tr: >-
-      Yüksek güvenlikli sanal makine geliştirme ortamında Salesforce uygulamaları için mimari
-      iyileştirmeler, hata düzeltmeleri ve şema bakımı gerçekleştirdim.
+      Temel iş platformları arasında güvenilir ve kesintisiz veri senkronizasyonu sağlamak için
+      platformlar arası veri entegrasyonlarını stabilize ettim.
+  - en: >-
+      Delivered architectural enhancements and bug remediation across full-stack enterprise
+      applications.
+    tr: >-
+      Full-stack kurumsal uygulamalarda mimari iyileştirmeler ve hata giderme çalışmaları teslim
+      ettim.
+  - en: >-
+      Maintained enterprise data schemas and troubleshot integration issues to protect release
+      quality.
+    tr: >-
+      Sürüm kalitesini korumak amacıyla kurumsal veri şemalarını yönettim ve entegrasyon
+      sorunlarını analiz edip çözdüm.
 tags:
-  - Integrations
-  - Apex
+  - Enterprise Integrations
   - Data Sync
-  - Salesforce DX
+  - System Architecture
+  - Data Schemas
+  - Hardened VM

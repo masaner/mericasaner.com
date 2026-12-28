@@ -1,6 +1,6 @@
 - id: mulesoft-integration-foundations
   name: Salesforce Certified MuleSoft Integration Foundations
-  issuer: Salesforce
+  issuer: Salesforce / MuleSoft
   kind: certification
   date: 2024-06
 
@@ -10,14 +10,8 @@
   kind: certification
   date: 2023-11
 
-- id: cicd-part-1
-  name: Salesforce CI/CD Part 1 — Fundamentals of SFDX and Git
-  issuer: Salesforce
-  kind: course
-  date: 2024-01
-
-- id: cicd-part-2
-  name: Salesforce CI/CD Part 2 — Continuous Integration with GitHub Actions
-  issuer: Salesforce
+- id: cicd-github-actions
+  name: CI/CD Part 1 & Part 2 — Git Workflows & Continuous Integration with GitHub Actions
+  issuer: GitHub Actions / CI/CD
   kind: course
   date: 2024-02

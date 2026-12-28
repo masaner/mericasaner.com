@@ -1,7 +1,7 @@
 company: Ritmus
 role:
-  en: Salesforce Developer
-  tr: Salesforce Geliştirici
+  en: Integration & Full-Stack Developer
+  tr: Entegrasyon ve Full-Stack Geliştiricisi
 employment: full-time
 start: 2021-10
 end: 2023-10
@@ -9,58 +9,41 @@ location:
   en: Istanbul, Türkiye
   tr: İstanbul, Türkiye
 context:
-  en: Salesforce consultancy — multi-cloud client projects.
-  tr: Salesforce danışmanlığı — çoklu cloud müşteri projeleri.
+  en: Enterprise CRM & cloud consultancy — multi-cloud client integrations.
+  tr: Kurumsal CRM ve bulut danışmanlığı — çoklu bulut müşteri entegrasyonları.
 highlights:
   - en: >-
-      Engineered an interactive telemetry and capacity dashboard for Azercosmos visualising satellite
-      transponder bandwidth, channel capacity and service contracts — replacing manual PowerPoint
-      reporting with an LWC + Chart.js UI powered by chained Batch Apex and Custom Metadata
-      orchestration.
+      Delivered multi-cloud analytics and CRM integration pipelines (Data Cloud, Marketing Cloud
+      Intelligence, Google Analytics) and custom REST API services for enterprise clients.
     tr: >-
-      Azercosmos için uydu transponder bant genişliğini, kanal kapasitesini ve hizmet sözleşmelerini
-      görselleştiren interaktif bir telemetri ve kapasite paneli geliştirdim; manuel PowerPoint
-      raporlamasını, zincirlenmiş Batch Apex ve Custom Metadata ile beslenen LWC + Chart.js arayüzüyle
-      değiştirdim.
+      Kurumsal müşteriler için çoklu bulut analitik ve CRM entegrasyon hatları (Data Cloud,
+      Marketing Cloud Intelligence, Google Analytics) ile özel REST API servisleri teslim ettim.
   - en: >-
-      Architected an omnichannel campaign automation solution for Bizim Toptan, building an
-      interactive LWC audience-filtering engine and custom REST API pipelines to dynamically segment
-      customers and dispatch targeted SMS campaigns.
+      Replaced manual PowerPoint reporting for Azercosmos with an automated satellite-capacity
+      dashboard (Web Components, Chart.js) fed by chained asynchronous batch pipelines.
     tr: >-
-      Bizim Toptan için çok kanallı bir kampanya otomasyon çözümü kurguladım; müşterileri dinamik
-      olarak segmentlere ayırıp hedefli SMS kampanyaları gönderen interaktif bir LWC kitle filtreleme
-      motoru ve özel REST API hatları geliştirdim.
+      Azercosmos için manuel PowerPoint raporlamasını, zincirlenmiş asenkron toplu iş hatlarıyla
+      beslenen otomatik uydu kapasite paneliyle (Web Components, Chart.js) değiştirdim.
   - en: >-
-      Developed full-stack Heroku (Node.js/PostgreSQL) and Flutter (Dart) mobile applications
-      integrated with Salesforce via custom Apex REST services — featured on the official Salesforce
-      Developers YouTube channel.
+      Built REST API pipelines and an audience-segmentation engine for Bizim Toptan SMS campaigns,
+      with real-time monitoring of dispatch queues, delivery rates, and webhook statuses.
     tr: >-
-      Özel Apex REST servisleriyle Salesforce'a entegre full-stack Heroku (Node.js/PostgreSQL) ve
-      Flutter (Dart) mobil uygulamaları geliştirdim — resmi Salesforce Developers YouTube kanalında
-      yer aldı.
+      Bizim Toptan SMS kampanyaları için REST API hatları ve kitle segmentasyon motoru geliştirerek
+      gönderim kuyrukları, teslim oranları ve webhook durumlarının gerçek zamanlı izlenmesini
+      sağladım.
   - en: >-
-      Developed real-time callout monitoring and telemetry dashboards tracking outbound API dispatch
-      queues, delivery rates and webhook statuses for customer communications.
+      Developed Heroku (Node.js / PostgreSQL) and Flutter apps via custom REST services and
+      mentored junior developers through design and code reviews.
     tr: >-
-      Müşteri iletişimi için giden API kuyruklarını, teslim oranlarını ve webhook durumlarını izleyen
-      gerçek zamanlı callout izleme ve telemetri panelleri geliştirdim.
-  - en: >-
-      Delivered multi-cloud marketing intelligence and analytics integrations using Marketing Cloud
-      Intelligence (Datorama), Data Cloud and Google Analytics.
-    tr: >-
-      Marketing Cloud Intelligence (Datorama), Data Cloud ve Google Analytics ile çoklu cloud
-      pazarlama zekâsı ve analitik entegrasyonları teslim ettim.
-  - en: >-
-      Designed enterprise REST APIs and mentored junior developers through architectural design,
-      implementation and clean-code Apex reviews.
-    tr: >-
-      Kurumsal REST API'ler tasarladım; mimari tasarım, geliştirme ve temiz kod odaklı Apex
-      incelemeleriyle junior geliştiricilere mentorluk yaptım.
+      Özel REST servisleri aracılığıyla Heroku (Node.js / PostgreSQL) ve Flutter uygulamaları
+      geliştirdim; tasarım ve kod incelemeleriyle junior geliştiricilere mentorluk yaptım.
 tags:
-  - Lightning Web Components
-  - Batch Apex
+  - REST APIs
+  - Web Components
   - Chart.js
+  - Async Batch Pipelines
   - Heroku
+  - Node.js
+  - PostgreSQL
   - Flutter
   - Data Cloud
-  - Datorama

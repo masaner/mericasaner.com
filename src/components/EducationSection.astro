@@ -1,0 +1,130 @@
+---
+import { useTranslations } from '@/i18n/utils';
+import type { Lang } from '@/i18n/ui';
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  profile: CollectionEntry<'profile'>['data'];
+  lang: Lang;
+}
+
+const { profile, lang } = Astro.props;
+const t = useTranslations(lang);
+const education = profile.education ?? [];
+---
+
+{education.length > 0 && (
+  <section id="education" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">{t('section.education.eyebrow')}</span>
+        <h2>{t('section.education.title')}</h2>
+        <p class="section-sub">{t('section.education.sub')}</p>
+      </div>
+
+      <ul class="education-list">
+        {education.map((item) => (
+          <li
+            class="education-card card"
+            data-track-hover={`education:${item.institution}`}
+            data-track-context={`Education · ${item.institution}`}
+          >
+            <div class="education-icon-wrapper" aria-hidden="true">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+            </div>
+
+            <div class="education-details">
+              <div class="education-top">
+                <span class="education-institution">{item.institution}</span>
+                <span class="badge education-period">{item.period}</span>
+              </div>
+              <h3 class="education-degree">{item.degree[lang]}</h3>
+              {item.note && <p class="education-note">{item.note[lang]}</p>}
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+)}
+
+<style>
+  .education-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .education-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.25rem;
+    padding: 1.5rem;
+    border-radius: var(--slds-g-radius-3);
+  }
+
+  .education-icon-wrapper {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: var(--slds-g-radius-2);
+    background: var(--bg-surface-subtle);
+    border: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--brand-color);
+  }
+
+  .education-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    flex: 1;
+  }
+
+  .education-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+
+  .education-institution {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+  }
+
+  .education-period {
+    font-size: 0.75rem;
+  }
+
+  .education-degree {
+    font-size: 1.0625rem;
+    line-height: 1.4;
+    color: var(--text-primary);
+  }
+
+  .education-note {
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: var(--text-secondary);
+  }
+</style>

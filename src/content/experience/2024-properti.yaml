@@ -1,7 +1,7 @@
 company: Properti
 role:
-  en: Senior Salesforce Developer
-  tr: Kıdemli Salesforce Geliştirici
+  en: Senior Full-Stack & Integration Engineer
+  tr: Kıdemli Full-Stack ve Entegrasyon Mühendisi
 employment: contract
 start: 2024-08
 end: 2025-03
@@ -13,35 +13,33 @@ context:
   tr: Gayrimenkul teknolojileri.
 highlights:
   - en: >-
-      Engineered a high-performance broker analytics dashboard leveraging Custom Metadata Types,
-      server-side caching and optimised SOQL to eliminate latency and deliver real-time,
-      user-specific insights.
+      Engineered a real-time broker analytics dashboard using server-side caching and optimized
+      queries to eliminate latency and deliver user-specific insights.
     tr: >-
-      Custom Metadata Type'lar, sunucu tarafı önbellekleme ve optimize SOQL sorgularıyla gecikmeyi
-      ortadan kaldıran, kullanıcıya özel gerçek zamanlı içgörüler sunan yüksek performanslı bir
-      broker analitik paneli geliştirdim.
+      Gecikmeyi ortadan kaldırmak ve kullanıcıya özel içgörüler sunmak için sunucu tarafı
+      önbellekleme ve optimize sorgular kullanan gerçek zamanlı bir broker analitik paneli
+      geliştirdim.
   - en: >-
-      Delivered a gamified broker promotion-incentive solution using Custom Metadata Types and
-      Lightning Web Components on Experience Cloud, driving broker adoption toward quarterly sales
-      targets.
+      Built metadata-driven configuration for dashboards and business rules, enabling changes
+      without code redeployment.
     tr: >-
-      Experience Cloud üzerinde Custom Metadata Type'lar ve Lightning Web Component'lerle, brokerları
-      çeyreklik satış hedeflerine yönlendiren oyunlaştırılmış bir teşvik çözümü geliştirdim.
+      Kod yeniden dağıtımı gerektirmeden değişiklik yapılabilmesini sağlayan, paneller ve iş
+      kuralları için meta veri odaklı yapılandırma mimarisi kurdum.
   - en: >-
-      Designed and integrated secure REST API endpoints connecting core Salesforce CRM pipelines with
-      external real estate platforms.
+      Delivered a gamified broker promotion-incentive application on reusable Web Components and
+      REST APIs, driving engagement toward quarterly sales targets.
     tr: >-
-      Temel Salesforce CRM süreçlerini harici gayrimenkul platformlarına bağlayan güvenli REST API uç
-      noktaları tasarlayıp entegre ettim.
+      Yeniden kullanılabilir Web Component’ler ve REST API’ler üzerinde çeyreklik satış hedeflerine
+      katılımı artıran oyunlaştırılmış bir broker teşvik uygulaması teslim ettim.
   - en: >-
-      Developed and maintained custom Salesforce applications powering core brokerage operations,
-      automating multi-step CRM workflows for greater process efficiency.
+      Designed secure REST API endpoints connecting core CRM pipelines with external real estate
+      platforms, automating multi-step brokerage workflows.
     tr: >-
-      Temel brokerlık operasyonlarını yürüten özel Salesforce uygulamaları geliştirip sürdürdüm; çok
-      adımlı CRM iş akışlarını otomatikleştirerek süreç verimliliğini artırdım.
+      Çok adımlı brokerlık iş akışlarını otomatikleştirmek için temel CRM hatlarını harici
+      gayrimenkul platformlarıyla bağlayan güvenli REST API uç noktaları tasarladım.
 tags:
-  - Lightning Web Components
-  - Experience Cloud
-  - Custom Metadata
-  - SOQL
   - REST APIs
+  - Web Components
+  - Metadata-Driven Config
+  - Server-Side Caching
+  - CRM Integration

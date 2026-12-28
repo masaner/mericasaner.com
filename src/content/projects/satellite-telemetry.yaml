@@ -1,42 +1,41 @@
 title:
-  en: Satellite Telemetry & Bandwidth Capacity Dashboard
-  tr: Uydu Telemetri ve Bant Genişliği Kapasite Paneli
+  en: Automated Satellite-Capacity Dashboard & Async Batch Pipelines
+  tr: Otomatik Uydu Kapasite Paneli ve Asenkron Veri Hatları
 org: Azercosmos (via Ritmus)
-period: 2022 — 2023
-order: 2
+period: '2022 — 2023'
+order: 3
 featured:
-  en: Replaced manual PowerPoint reporting with real-time LWC + Chart.js
-  tr: Manuel PowerPoint raporlamasını gerçek zamanlı LWC + Chart.js ile değiştirdi
+  en: Replaced manual PowerPoint reporting with Web Components + Chart.js
+  tr: Manuel PowerPoint raporlamasını Web Components + Chart.js ile değiştirdi
 challenge:
   en: >-
     Azercosmos engineers and account managers tracked satellite transponder bandwidth, channel
-    frequencies, and commercial service contracts through cumbersome, manually compiled PowerPoint
-    decks that caused reporting lags and data sync errors.
+    capacity, and commercial service contracts through manually compiled PowerPoint decks, causing
+    reporting delays and recurring data sync errors.
   tr: >-
     Azercosmos mühendisleri ve müşteri yöneticileri, uydu transponder bant genişliğini, kanal
-    frekanslarını ve ticari sözleşmeleri manuel hazırlanan PowerPoint sunumlarıyla takip ediyordu; bu
-    da raporlama gecikmelerine ve veri senkronizasyon hatalarına yol açıyordu.
+    kapasitesini ve ticari hizmet sözleşmelerini manuel hazırlanan PowerPoint sunumlarıyla takip
+    ediyor; bu da raporlama gecikmelerine ve veri senkronizasyon hatalarına yol açıyordu.
 contribution:
   en: >-
-    Architected an end-to-end telemetry dashboard using Lightning Web Components and Chart.js.
-    Designed a resilient data-processing pipeline powered by chained Batch Apex and Custom Metadata
-    Types to calculate frequency utilization, handle high-volume data streams, and update analytics
-    asynchronously.
+    Architected an automated satellite-capacity dashboard built on Web Components and Chart.js, fed
+    by chained asynchronous batch pipelines that process high-volume utilization data and keep
+    analytics continuously synchronized across operational records.
   tr: >-
-    Lightning Web Components ve Chart.js kullanarak uçtan uca bir telemetri paneli tasarladım.
-    Frekans kullanım oranlarını hesaplamak, yüksek hacimli veri akışlarını işlemek ve analitiği
-    asenkron güncellemek için zincirlenmiş Batch Apex ve Custom Metadata Type'lar üzerine kurulu
-    dayanıklı bir veri işleme hattı kurguladım.
+    Yüksek hacimli kullanım verilerini işleyip operasyonel kayıtlar genelinde analitiği sürekli
+    senkronize tutan zincirlenmiş asenkron toplu iş hatlarıyla beslenen, Web Components ve Chart.js
+    tabanlı otomatik bir uydu kapasite paneli tasarladım.
 outcome:
   en: >-
-    Completely eliminated manual report generation, providing leadership with real-time visibility
-    into transponder capacity and customer contract statuses directly inside Salesforce.
+    Replaced manual PowerPoint deck compilation with reliable, automated capacity visibility,
+    giving engineering and commercial teams up-to-date insight into transponder utilization and
+    service contracts.
   tr: >-
-    Manuel rapor üretimini tamamen ortadan kaldırarak yönetime transponder kapasitesi ve müşteri
-    sözleşme durumları hakkında Salesforce içinden anlık ve güvenilir görünürlük sağladı.
+    Manuel PowerPoint sunumu hazırlama sürecini güvenilir ve otomatik kapasite görünürlüğüyle
+    değiştirerek mühendislik ve ticari ekiplere güncel transponder kullanım verisi sağladı.
 tags:
-  - Lightning Web Components
-  - Chained Batch Apex
+  - Web Components
   - Chart.js
-  - Custom Metadata
-  - Telemetry
+  - Async Batch Pipelines
+  - Data Orchestration
+  - REST APIs

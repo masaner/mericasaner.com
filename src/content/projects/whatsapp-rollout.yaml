@@ -1,47 +1,54 @@
 title:
-  en: Enterprise WhatsApp Business API Rollout & Azure SSO
-  tr: Kurumsal WhatsApp Business API Entegrasyonu ve Azure SSO
+  en: GDPR-Compliant WhatsApp Business API & Azure Entra ID SSO
+  tr: GDPR Uyumlu WhatsApp Business API ve Azure Entra ID SSO
 org: Enpal
 period: '2025 — 2026'
-order: 1
+order: 2
 featured:
-  en: 950+ users migrated · GDPR compliant B2C messaging at scale
-  tr: 950+ kullanıcı taşındı · Ölçekte GDPR uyumlu B2C mesajlaşma
+  en: 950+ users migrated · 1.6M+ production records validated
+  tr: 950+ kullanıcı taşındı · 1,6M+ canlı kayıt doğrulandı
 challenge:
   en: >-
-    Enpal needed to transition customer acquisition messaging to a compliant, high-throughput B2C
-    communication channel while maintaining strict EU GDPR data residency, preventing race
-    conditions on incoming webhooks, and seamlessly connecting a custom Azure web app via Microsoft
-    Entra ID.
+    Enpal needed to migrate customer acquisition messaging to a GDPR-compliant B2C channel with
+    webhook-based message handling while securing a custom Azure web application with Microsoft
+    Entra ID (SSO), preventing unauthorized privilege escalation during dynamic user impersonation,
+    and maintaining high release quality across multi-tier sandboxes.
   tr: >-
-    Enpal'in müşteri kazanımı mesajlaşmasını, katı AB GDPR veri koruma standartlarına uygun, yüksek
-    hacimli bir B2C kanalına taşıması gerekiyordu. Aynı zamanda gelen webhook'larda yarış durumlarını
-    (race condition) önlemek ve Microsoft Entra ID ile özel bir Azure web uygulamasını bağlamak
-    gerekiyordu.
+    Enpal’in müşteri kazanımı mesajlaşmasını webhook tabanlı, GDPR uyumlu bir B2C kanalına
+    taşıması; özel bir Azure web uygulamasını Microsoft Entra ID (SSO) ile güvenceye alması,
+    dinamik kullanıcı taklidinde yetkisiz ayrıcalık yükseltme riskini önlemesi ve çok katmanlı
+    sandbox’larda yüksek sürüm kalitesini koruması gerekiyordu.
 contribution:
   en: >-
-    Led the technical architecture of the WhatsApp Business API solution (via Lime Connect).
-    Implemented OAuth authentication, secure webhook listener endpoints with transactional retry
-    logic, Salesforce External Client Apps, and automated A/B sandbox data-seeding pipelines.
-    Stress-tested logic against 1.6M+ production records.
+    Led the WhatsApp Business API integration (via Lime Connect) using OAuth authentication and
+    webhook message handling. Engineered OAuth 2.0 JWT Bearer authentication with role-based
+    permission guardrails, migrated cross-domain API suites from Postman to Bruno, and
+    co-architected Azure backend integration endpoints with automated A/B environment configuration
+    and data seeding. Validated business logic against 1.6M+ production records, shipped a 15+
+    component UI library backed by 55 automated tests, and introduced rule-based AI agent
+    workflows.
   tr: >-
-    WhatsApp Business API çözümünün (Lime Connect) teknik mimarisini yönettim. OAuth kimlik
-    doğrulaması, işlemsel yeniden deneme mantığına sahip güvenli webhook uç noktaları, Salesforce
-    External Client App'leri ve otomatik A/B sandbox veri tohumlama hatları kurdum. Canlıdaki 1,6M+
-    kayıt üzerinde stres testleri gerçekleştirdim.
+    OAuth kimlik doğrulaması ve webhook tabanlı mesaj işleme kullanarak WhatsApp Business API
+    entegrasyonunu (Lime Connect) yönettim. Rol tabanlı izin korumalı OAuth 2.0 JWT Bearer kimlik
+    doğrulaması geliştirdim, alanlar arası API paketlerini Postman’den Bruno’ya taşıdım ve
+    otomatik A/B ortam yapılandırması ile veri tohumlama içeren Azure backend entegrasyon uç
+    noktalarının mimarisine ortak oldum. İş mantığını 1,6M+ canlı kayıt üzerinde doğruladım, 55
+    otomatik testli 15+ bileşenli UI kütüphanesi yayınladım ve kural tabanlı yapay zekâ ajanı iş
+    akışlarını devreye aldım.
 outcome:
   en: >-
-    Migrated 950+ users with zero downtime, eliminated false-positive customer warnings, reduced PR
-    review cycles through Bruno API suites & automated AI guardrails, and lowered Apex CI/CD test
-    execution from minutes to seconds.
+    Migrated 950+ users to a compliant B2C channel, prevented unauthorized privilege escalation,
+    eliminated false-positive warnings (zero across 1.6M+ records), and cut CI/CD test runtime from
+    minutes to seconds.
   tr: >-
-    950'den fazla kullanıcıyı sıfır kesintiyle taşıdık; hatalı müşteri uyarılarını sıfırladık, Bruno
-    API test paketleri ve yapay zekâ denetimleriyle PR döngülerini kısalttık ve Apex CI/CD test
-    sürelerini dakikalardan saniyelere indirdik.
+    950+ kullanıcıyı GDPR uyumlu B2C kanalına taşıdık, yetkisiz ayrıcalık yükseltme riskini
+    engelledik, 1,6M+ kayıtta hatalı uyarıları sıfırladık ve CI/CD test süresini dakikalardan
+    saniyelere indirdik.
 tags:
   - WhatsApp Business API
+  - OAuth 2.0 (JWT Bearer)
   - Microsoft Entra ID
-  - OAuth 2.0
-  - External Client Apps
-  - Apex
   - Azure
+  - Webhooks
+  - Bruno
+  - AI Agents

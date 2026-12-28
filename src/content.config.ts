@@ -56,6 +56,17 @@ const profile = defineCollection({
     }),
     about: z.object({ en: z.array(z.string()).min(1), tr: z.array(z.string()).min(1) }),
     languages: z.array(z.object({ name: localized, level: localized })),
+    /** Academic education entries displayed on the resume and about sidebar. */
+    education: z
+      .array(
+        z.object({
+          degree: localized,
+          institution: z.string(),
+          period: z.string(),
+          note: localized.optional(),
+        }),
+      )
+      .optional(),
     /** Salesforce-style “record” card shown in the hero. */
     recordFields: z.array(z.object({ label: localized, value: localized })),
     /** Core engineering capabilities and focus areas (replaces rigid career path). */
@@ -87,7 +98,9 @@ const experience = defineCollection({
     company: z.string(),
     url: z.url().optional(),
     role: localized,
-    employment: z.enum(['full-time', 'contract', 'part-time', 'internship']).default('full-time'),
+    employment: z
+      .enum(['full-time', 'contract', 'part-time', 'internship', 'founder'])
+      .default('full-time'),
     start: yearMonth,
     /** Omit (or set to null) for your current role — it will display as “Present”. */
     end: yearMonth.nullable().optional(),

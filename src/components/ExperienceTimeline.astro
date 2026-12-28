@@ -32,11 +32,13 @@ const sorted = [...experiences].sort((a, b) => b.data.start.localeCompare(a.data
         const isCurrent = !d.end;
 
         const employmentLabel =
-          d.employment === 'contract'
-            ? t('common.contract')
-            : d.employment === 'internship'
-              ? t('common.internship')
-              : t('common.fulltime');
+          d.employment === 'founder'
+            ? t('common.founder')
+            : d.employment === 'contract'
+              ? t('common.contract')
+              : d.employment === 'internship'
+                ? t('common.internship')
+                : t('common.fulltime');
 
         return (
           <article

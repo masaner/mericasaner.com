@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "version": "1.0.0",
-  "description": "Personal portfolio of Meriç Alper Aşaner, Senior Salesforce Developer & Integration Engineer.",
+  "description": "Personal portfolio of Meriç Alper Aşaner, Senior Integration & API Engineer.",
   "engines": {
     "node": ">=24"
   },

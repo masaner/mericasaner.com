@@ -1,52 +1,44 @@
 company: Corendon
 role:
-  en: Salesforce Developer
-  tr: Salesforce Geliştirici
+  en: Full-Stack & Integration Developer
+  tr: Full-Stack ve Entegrasyon Geliştiricisi
 employment: full-time
 start: 2023-10
 end: 2024-04
 location:
-  en: Netherlands / Türkiye
-  tr: Hollanda / Türkiye
+  en: Antalya, Türkiye
+  tr: Antalya, Türkiye
 context:
   en: Airline & travel group.
   tr: Havayolu ve seyahat grubu.
 highlights:
   - en: >-
       Architected an automated MongoDB data-archiving pipeline offloading legacy CRM records,
-      significantly reducing Salesforce storage consumption and avoiding recurring storage overage
-      costs.
+      reducing platform storage consumption and avoiding recurring overage costs.
     tr: >-
-      Eski CRM kayıtlarını MongoDB'ye aktaran otomatik bir arşivleme hattı kurguladım; Salesforce
-      depolama kullanımını önemli ölçüde azaltıp tekrarlayan depolama aşım maliyetlerinin önüne
-      geçtim.
+      Eski CRM kayıtlarını aktaran otomatik bir MongoDB veri arşivleme hattı tasarlayarak platform
+      depolama tüketimini azalttım ve tekrarlayan aşım maliyetlerinin önüne geçtim.
   - en: >-
-      Established the organisation's foundational Salesforce DevOps release processes (SFDX, GitHub
-      Actions CI/CD), accelerating sprint deployment cycles and release governance.
+      Established the organization’s first CI/CD release process (GitHub Actions), accelerating
+      sprint deployments and release governance.
     tr: >-
-      Şirketin temel Salesforce DevOps sürüm süreçlerini (SFDX, GitHub Actions CI/CD) kurarak sprint
-      dağıtım döngülerini ve sürüm yönetişimini hızlandırdım.
+      Kuruluşun ilk CI/CD sürüm sürecini (GitHub Actions) kurarak sprint dağıtımlarını ve sürüm
+      yönetişimini hızlandırdım.
   - en: >-
-      Led the implementation of an AI-powered Einstein Chatbot to automate customer inquiry triage and
-      reduce live support queue volume.
+      Led an AI-powered chatbot for customer inquiry triage, intent classification, and live-support
+      queue deflection.
     tr: >-
-      Müşteri taleplerinin ön değerlendirmesini otomatikleştiren ve canlı destek kuyruğunu azaltan
-      yapay zekâ destekli Einstein Chatbot uygulamasını yönettim.
+      Müşteri taleplerinin ön değerlendirmesi, niyet sınıflandırması ve canlı destek kuyruğunu
+      azaltmaya yönelik yapay zekâ destekli chatbot projesini yönettim.
   - en: >-
-      Engineered a custom campaign management framework on custom objects, delivering full marketing
-      campaign capabilities without auxiliary Marketing Cloud licensing costs.
+      Engineered a custom campaign management framework that removed third-party licensing costs,
+      plus a targeted notification system for segmented internal user groups.
     tr: >-
-      Özel nesneler üzerinde bir kampanya yönetim altyapısı geliştirerek ek Marketing Cloud lisans
-      maliyeti olmadan eksiksiz pazarlama kampanyası kabiliyeti sağladım.
-  - en: >-
-      Built a targeted notification system delivering segmented operational announcements to distinct
-      internal user groups.
-    tr: >-
-      Farklı iç kullanıcı gruplarına segmentlere ayrılmış operasyonel duyurular ileten hedefli bir
-      bildirim sistemi geliştirdim.
+      Üçüncü taraf lisans maliyetlerini ortadan kaldıran özel bir kampanya yönetim altyapısı ve
+      segmentlere ayrılmış iç kullanıcı grupları için hedefli bir bildirim sistemi geliştirdim.
 tags:
   - MongoDB
-  - Salesforce DX
-  - GitHub Actions
-  - Einstein Bots
-  - Apex
+  - GitHub Actions CI/CD
+  - Data Archiving
+  - AI Chatbot
+  - REST APIs

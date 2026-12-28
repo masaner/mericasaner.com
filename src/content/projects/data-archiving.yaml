@@ -1,42 +1,44 @@
 title:
-  en: Automated MongoDB CRM Data-Archiving & DevOps Engine
-  tr: Otomatik MongoDB CRM Veri Arşivleme ve DevOps Altyapısı
+  en: Automated MongoDB Data-Archiving, CI/CD & AI Triage Pipeline
+  tr: Otomatik MongoDB Veri Arşivleme, CI/CD ve Yapay Zekâ Ön Değerlendirme
 org: Corendon
-period: 2023 — 2024
-order: 3
+period: '2023 — 2024'
+order: 4
 featured:
-  en: Eliminated recurring storage overage fees & instituted SFDX CI/CD
-  tr: Depolama aşım maliyetlerini sonlandırdı ve SFDX CI/CD standardı kurdu
+  en: Offloaded legacy CRM data & built the org’s first GitHub Actions CI/CD
+  tr: Eski CRM verilerini arşivledi ve kurumun ilk GitHub Actions CI/CD hattını kurdu
 challenge:
   en: >-
-    Rapidly accumulating flight and passenger CRM records threatened platform storage limits,
-    causing recurring high-tier licensing costs. In addition, manual deployment procedures caused
-    release friction and extended sprint cycles.
+    Accumulating CRM records drove rising platform storage consumption and recurring overage costs,
+    while manual release steps slowed sprint deployments and high support inquiry volume strained
+    live-support queues.
   tr: >-
-    Hızla biriken uçuş ve yolcu CRM kayıtları platform depolama sınırlarını zorlayarak tekrarlayan
-    yüksek ek depolama maliyetlerine neden oluyordu. Ayrıca manuel dağıtım süreçleri sürüm
-    sürtünmelerine ve uzayan sprint döngülerine yol açıyordu.
+    Biriken CRM kayıtları platform depolama tüketimini ve tekrarlayan aşım maliyetlerini
+    artırıyordu; manuel dağıtım adımları sprint sürümlerini yavaşlatıyor, yüksek talep hacmi ise
+    canlı destek kuyruklarını zorluyordu.
 contribution:
   en: >-
-    Engineered an automated data-archiving pipeline that offloaded historical CRM records into
-    external MongoDB collections while preserving fast lookup references in Salesforce. Built the
-    company's first standardized SFDX + GitHub Actions CI/CD pipeline and an AI Einstein Chatbot
-    for automated passenger inquiry triage.
+    Architected an automated MongoDB data-archiving pipeline offloading legacy CRM records,
+    established the organization’s first CI/CD release process with GitHub Actions, led an
+    AI-powered chatbot for inquiry triage and intent classification, and built a custom campaign
+    management framework with segmented internal notifications.
   tr: >-
-    Geçmiş CRM kayıtlarını Salesforce içindeki hızlı arama referanslarını koruyarak harici MongoDB
-    koleksiyonlarına aktaran otomatik bir veri arşivleme hattı geliştirdim. Şirketin ilk standart
-    SFDX + GitHub Actions CI/CD hattını ve yolcu taleplerini otomatik önceliklendiren yapay zekâ
-    destekli Einstein Chatbot uygulamasını kurdum.
+    Eski CRM kayıtlarını aktaran otomatik bir MongoDB veri arşivleme hattı tasarladım, GitHub
+    Actions ile kurumun ilk CI/CD sürüm sürecini kurdum, talep ön değerlendirmesi ve niyet
+    sınıflandırması için yapay zekâ destekli bir chatbot yönettim ve segmentlere ayrılmış iç
+    bildirimlerle özel bir kampanya yönetim altyapısı geliştirdim.
 outcome:
   en: >-
-    Substantially slashed Salesforce data storage consumption, permanently preventing license
-    overage costs, and reduced release deployment times across sprint cadences.
+    Reduced platform storage consumption and avoided recurring overage fees, accelerated sprint
+    deployments with governed CI/CD releases, deflected live-support queues via AI triage, and
+    eliminated third-party campaign licensing costs.
   tr: >-
-    Salesforce veri depolama tüketimini ciddi oranda düşürerek ek lisans maliyetlerinin önüne geçti
-    ve sprint döngülerinde sürüm dağıtım sürelerini hissedilir biçimde kısalttı.
+    Platform depolama tüketimini azaltarak ek aşım maliyetlerini önledi, yönetişimli CI/CD ile
+    sprint dağıtımlarını hızlandırdı, yapay zekâ ön değerlendirmesiyle canlı destek kuyruğunu
+    rahatlattı ve üçüncü taraf kampanya lisans maliyetlerini ortadan kaldırdı.
 tags:
   - MongoDB
-  - Salesforce DX
   - GitHub Actions CI/CD
-  - Einstein Bots
   - Data Archiving
+  - AI Chatbot
+  - REST APIs
