@@ -35,7 +35,9 @@ const sorted = [...projects].sort((a, b) => a.data.order - b.data.order);
             <div class="project-header">
               <div class="project-meta">
                 <span class="project-org">{d.org}</span>
-                <span class="project-period">{d.period}</span>
+                <span class="project-period">
+                  {d.period.replace(/\bPresent\b/, t('common.present'))}
+                </span>
               </div>
               <h3 class="project-title">{d.title[lang]}</h3>
               {d.featured && (
@@ -109,6 +111,10 @@ const sorted = [...projects].sort((a, b) => a.data.order - b.data.order);
   @media (min-width: 900px) {
     .projects-grid {
       grid-template-columns: 1fr 1fr;
+    }
+
+    .project-card:first-child:nth-last-child(odd) {
+      grid-column: 1 / -1;
     }
   }
 

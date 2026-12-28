@@ -1,86 +1,89 @@
 - id: integration-apis
   order: 1
   group:
-    en: Integration & APIs
-    tr: Entegrasyon ve API'ler
+    en: API & Integration Architecture
+    tr: API ve Entegrasyon Mimarisi
   items:
-    - REST APIs
-    - OAuth 2.0 (JWT Bearer)
-    - Microsoft Entra ID (SSO)
-    - AI Agents & Tool Orchestration
-    - MuleSoft (iPaaS)
-    - DataWeave
-    - External Client Apps
-    - Webhooks & Events
-    - WhatsApp Business API (Lime Connect)
-    - API Testing (Bruno)
-    - GDPR Compliance
+    - API-Led Connectivity
+    - REST, SOAP & HTTP
+    - Enterprise Integration Patterns
+    - Event-Driven Architecture
+    - Webhooks & Asynchronous Messaging
+    - Data Transformation & Orchestration
+    - JSON, XML & CSV
+    - MuleSoft
+    - AI Agent Integration
 
-- id: salesforce-platform
+- id: security-identity
   order: 2
   group:
-    en: Salesforce Platform
-    tr: Salesforce Platformu
+    en: API Security, Identity & Compliance
+    tr: API Güvenliği, Kimlik ve Uyum
   items:
-    - Apex (Enterprise Patterns)
-    - Chained Batch Apex
-    - Lightning Web Components (LWC)
-    - Custom Metadata Types
-    - SOQL / SOSL Optimization
-    - Flows & Process Automation
-    - Einstein Chatbot
-    - Salesforce DX (SFDX)
+    - OAuth 2.0 (JWT Bearer)
+    - OpenID Connect / SSO
+    - Microsoft Entra ID
+    - JWT & API Security
+    - Role-Based Guardrails
+    - Row-Level Security (RLS)
+    - GDPR Compliance
+    - API Testing (Bruno)
 
 - id: cloud-databases
   order: 3
   group:
-    en: Cloud & Databases
-    tr: Bulut ve Veritabanları
+    en: Cloud Platforms & Databases
+    tr: Bulut Platformları ve Veritabanları
   items:
-    - Sales Cloud
-    - Service Cloud
-    - Experience Cloud
-    - Data Cloud
     - Microsoft Azure
-    - MongoDB
+    - Cloudflare Workers
+    - Vercel
+    - Supabase
     - PostgreSQL
+    - MongoDB
+    - SQL
     - Heroku
-
-- id: devops-quality
-  order: 4
-  group:
-    en: DevOps & Engineering Quality
-    tr: DevOps ve Mühendislik Kalitesi
-  items:
-    - Git & GitHub Actions
-    - SFDX CI/CD Pipelines
-    - Selector & Service Layers
-    - Mock-Driven Unit Tests
-    - Automated Data-Seeding
-    - Scratch Orgs & Sandboxes
+    - Resend
 
 - id: languages-frameworks
+  order: 4
+  group:
+    en: Languages & Full-Stack
+    tr: Diller ve Full-Stack
+  items:
+    - Node.js
+    - TypeScript / JavaScript
+    - Python
+    - C# / .NET MVC
+    - React & Next.js
+    - React Native
+    - Web Components
+    - Flutter (Dart)
+
+- id: devops-observability
   order: 5
   group:
-    en: Languages & Frameworks
-    tr: Diller ve Çatılar
+    en: CI/CD, DevOps & Observability
+    tr: CI/CD, DevOps ve Gözlemlenebilirlik
   items:
-    - JavaScript (ESNext / TypeScript)
-    - Python
-    - React & Next.js
-    - Swift (iOS)
-    - Dart (Flutter)
-    - Apex
-    - SQL
-    - HTML5 & Modern CSS
+    - GitHub Actions CI/CD
+    - Git
+    - Copado
+    - Datadog
+    - Monitoring & Logging
+    - Automated Testing
+    - Sandbox Data Seeding
+    - Technical Documentation
 
-- id: analytics-bi
+- id: enterprise-analytics
   order: 6
   group:
-    en: Analytics & BI
-    tr: Analitik ve BI
+    en: Enterprise CRM & Analytics
+    tr: Kurumsal CRM ve Analitik
   items:
-    - Marketing Cloud Intelligence (Datorama)
-    - Tableau
+    - Salesforce Platform
+    - Data Cloud
+    - Marketing Cloud Intelligence
     - Google Analytics
+    - WhatsApp Business API
     - Chart.js

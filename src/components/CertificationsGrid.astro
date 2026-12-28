@@ -121,6 +121,10 @@ const t = useTranslations(lang);
     .cert-grid {
       grid-template-columns: 1fr 1fr;
     }
+
+    .cert-card:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+    }
   }
 
   .cert-card {

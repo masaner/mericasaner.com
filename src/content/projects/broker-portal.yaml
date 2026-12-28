@@ -1,41 +1,46 @@
 title:
-  en: High-Performance Broker Analytics & Gamification Portal
-  tr: Yüksek Performanslı Broker Analitik ve Oyunlaştırma Portalı
+  en: Real-Time Broker Analytics & External Real Estate API Integrations
+  tr: Gerçek Zamanlı Broker Analitik ve Harici Emlak API Entegrasyonları
 org: Properti
-period: 2024 — 2025
-order: 4
+period: '2024 — 2025'
+order: 5
 featured:
-  en: Experience Cloud portal driving real-time broker adoption
-  tr: Gerçek zamanlı broker katılımını artıran Experience Cloud portalı
+  en: Metadata-driven config without redeployment & cached real-time KPIs
+  tr: Yeniden dağıtım gerektirmeyen meta veri yapılandırması ve önbellekli KPI’lar
 challenge:
   en: >-
-    Real estate brokers faced sluggish dashboard loads and disjointed incentives, hindering daily
-    adoption and visibility into performance targets across Switzerland's regional brokerage
-    networks.
+    Brokers across regional real estate teams needed latency-free performance visibility and
+    engaging incentive tracking, while core CRM pipelines had to integrate cleanly with external
+    real estate platforms and allow rapid business-rule updates without code redeployment.
   tr: >-
-    Gayrimenkul brokerları yavaş yüklenen paneller ve dağınık teşvik sistemleri nedeniyle çeyreklik
-    hedeflerini takip etmekte zorlanıyor, bu da platform benimsenmesini olumsuz etkiliyordu.
+    Bölgesel emlak ekiplerindeki brokerların gecikmesiz performans görünürlüğüne ve etkili teşvik
+    takibine ihtiyacı vardı; ayrıca temel CRM hatlarının harici gayrimenkul platformlarıyla güvenli
+    biçimde entegre edilmesi ve iş kurallarının kod yeniden dağıtımı olmadan güncellenebilmesi
+    gerekiyordu.
 contribution:
   en: >-
-    Engineered an interactive analytics dashboard and gamified promotion-incentive component suite
-    on Experience Cloud. Utilized Custom Metadata Types, server-side caching, and laser-optimized
-    SOQL to deliver instant, broker-specific KPIs, while integrating secure REST APIs with external
-    real estate platforms.
+    Engineered a real-time broker analytics dashboard using server-side caching and optimized
+    queries, built metadata-driven configuration for dashboards and business rules, delivered a
+    gamified promotion-incentive app on reusable Web Components and REST APIs, and designed secure
+    REST API endpoints connecting core CRM pipelines with external real estate platforms.
   tr: >-
-    Experience Cloud üzerinde interaktif bir analitik paneli ve oyunlaştırılmış teşvik bileşen seti
-    geliştirdim. Anlık ve broker'a özel KPI'lar sunmak için Custom Metadata Type'lar, sunucu tarafı
-    önbellekleme ve optimize SOQL sorguları kullandım; ayrıca harici emlak platformlarıyla güvenli
-    REST API entegrasyonu kurdum.
+    Sunucu tarafı önbellekleme ve optimize sorgularla gerçek zamanlı bir broker analitik paneli
+    geliştirdim; paneller ve iş kuralları için meta veri odaklı yapılandırma kurdum, yeniden
+    kullanılabilir Web Component’ler ve REST API’ler üzerinde oyunlaştırılmış teşvik uygulaması
+    teslim ettim ve temel CRM hatlarını harici emlak platformlarına bağlayan güvenli REST API uç
+    noktaları tasarladım.
 outcome:
   en: >-
-    Eliminated query latency, accelerated broker engagement toward sales quotas, and automated
-    multi-step CRM operations with high reliability.
+    Eliminated dashboard latency, enabled rule and dashboard updates without code redeployment,
+    drove broker engagement toward quarterly sales targets, and automated multi-step brokerage
+    workflows.
   tr: >-
-    Sorgu gecikmelerini sıfırladı, satış kotalarına yönelik broker katılımını artırdı ve çok adımlı
-    CRM operasyonlarını yüksek güvenilirlikle otomatikleştirdi.
+    Panel gecikmesini ortadan kaldırdı, kod yeniden dağıtımı olmadan kural ve panel güncellemelerini
+    mümkün kıldı, çeyreklik satış hedeflerine yönelik katılımı artırdı ve çok adımlı brokerlık iş
+    akışlarını otomatikleştirdi.
 tags:
-  - Lightning Web Components
-  - Experience Cloud
-  - Custom Metadata Types
-  - SOQL Optimization
   - REST APIs
+  - Web Components
+  - Server-Side Caching
+  - Metadata-Driven Config
+  - CRM Integration

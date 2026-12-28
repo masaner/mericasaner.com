@@ -8,24 +8,24 @@ main:
   initials: MA
 
   title:
-    en: Senior Full Stack Engineer & Integration Architect
-    tr: Kıdemli Full Stack Yazılım Mühendisi & Entegrasyon Mimarı
+    en: Senior Integration & API Engineer
+    tr: Kıdemli Entegrasyon ve API Mühendisi
 
   # Wrap the highlighted words in *asterisks*.
   headline:
-    en: Building scalable full-stack applications & *enterprise integrations.*
-    tr: Ölçeklenebilir full stack uygulamalar ve *kurumsal entegrasyonlar.*
+    en: Designing scalable APIs & *enterprise integrations.*
+    tr: Ölçeklenebilir API’ler ve *kurumsal entegrasyonlar.*
 
   # {years} is replaced automatically with your years of experience (from careerStart).
   lede:
     en: >-
-      {years}+ years engineering robust web applications, high-throughput REST APIs, and automated
-      data pipelines across modern cloud environments (TypeScript, Python, Azure) with deep enterprise
-      CRM & Salesforce ecosystem expertise.
+      {years}+ years designing and delivering scalable enterprise integrations, REST/SOAP APIs,
+      OAuth 2.0 & Microsoft Entra ID security, and event-driven cloud platforms across Europe and
+      Turkey — MuleSoft & Salesforce certified.
     tr: >-
-      Modern bulut ortamlarında (TypeScript, Python, Azure) güçlü web uygulamaları, yüksek hacimli
-      REST API'ler ve veri hatları kurgulayarak geçen {years}+ yıl — derin kurumsal CRM ve Salesforce
-      ekosistemi uzmanlığıyla bir arada.
+      Avrupa ve Türkiye genelinde ölçeklenebilir kurumsal entegrasyonlar, REST/SOAP API’ler,
+      OAuth 2.0 ve Microsoft Entra ID güvenliği ile olay güdümlü bulut platformları tasarlayarak
+      geçen {years}+ yıl — MuleSoft ve Salesforce sertifikalı.
 
   location:
     en: Istanbul, Türkiye
@@ -49,43 +49,42 @@ main:
   about:
     en:
       - >-
-        I'm a full stack software engineer who bridges modern web technologies with complex
-        enterprise backends. While my technical toolkit spans TypeScript, Python, Node.js, relational
-        and document databases, I bring a unique superpower: deep expertise inside the Salesforce
-        ecosystem and the mission-critical integration layers connecting it to external clouds.
+        I'm a Senior Integration & API Engineer with 5+ years of experience designing and
+        delivering scalable enterprise integrations, API-led connectivity, REST/SOAP APIs,
+        webhooks, and event-driven cloud platforms across Europe and Turkey.
       - >-
-        From architecting OAuth 2.0 and Microsoft Entra ID authentication to building high-performance
-        reactive interfaces (React, Next.js, Lightning Web Components) and orchestrating chained
-        asynchronous data pipelines, I focus on clean code, test-driven reliability (mock-driven unit
-        tests, Selector patterns), and continuous delivery.
+        My track record spans GDPR-compliant integrations supporting 950+ users, business logic
+        validated against 1.6M+ production records with zero false-positive warnings, OAuth 2.0 JWT
+        Bearer and Microsoft Entra ID (SSO) security, and CI/CD automation (GitHub Actions, Copado)
+        alongside Datadog observability and AI agent integration.
       - >-
-        Whether designing greenfield web platforms or untangling legacy enterprise architectures, I care
-        about building maintainable systems that scale smoothly, respect strict compliance standards,
-        and remain an absolute joy for other engineers to extend.
+        MuleSoft and Salesforce certified, I combine hands-on backend and full-stack engineering
+        (Node.js, Python, C#, PostgreSQL, MongoDB, Microsoft Azure) with thorough technical
+        documentation, automated testing, and reliable cross-system orchestration.
       - >-
-        On the side, I explore mobile application architecture and indie product building as an active
-        hobby under my personal software studio, Americasoftware. I recently designed and shipped
-        Runapy, an iOS mobile application and community platform for running clubs.
+        I am also the Founder & Lead Full-Stack / Cloud Engineer of Runapy — a multi-tenant cloud
+        and mobile platform running on 15+ serverless microservices with real-time BLE beacon
+        check-in ingestion, published on the Apple App Store — and author of open-source
+        ApexGuard, alongside independent product R&D under Americasoftware.
     tr:
       - >-
-        Modern web teknolojilerini karmaşık kurumsal backend sistemleriyle buluşturan bir full stack
-        yazılım mühendisiyim. Teknik araç setim TypeScript, Python, Node.js, ilişkisel ve doküman
-        veritabanlarını kapsarken, kurumsal dünyada fark yaratan bir avantaja da sahibim: Salesforce
-        ekosisteminde ve onu harici bulut sistemlerine bağlayan kritik entegrasyon katmanlarında derin
-        tecrübe.
+        Avrupa ve Türkiye genelinde ölçeklenebilir kurumsal entegrasyonlar, API odaklı bağlantı
+        (API-led connectivity), REST/SOAP API’ler, webhook’lar ve olay güdümlü bulut platformları
+        tasarlayıp teslim eden 5+ yıl deneyimli bir Kıdemli Entegrasyon ve API Mühendisiyim.
       - >-
-        OAuth 2.0 ve Microsoft Entra ID kimlik doğrulamasından yüksek performanslı reaktif arayüzlere
-        (React, Next.js, Lightning Web Components) ve zincirlenmiş asenkron veri hatlarına kadar odak
-        noktam; temiz kod, test odaklı güvenilirlik (mock tabanlı birim testleri, Selector kalıpları)
-        ve sürekli dağıtımdır (CI/CD).
+        950+ kullanıcıyı destekleyen GDPR uyumlu entegrasyonlar, 1,6 milyonu aşkın canlı kayıt
+        üzerinde sıfır hatalı uyarıyla doğrulanan iş mantığı, OAuth 2.0 JWT Bearer ve Microsoft
+        Entra ID (SSO) güvenliği ile GitHub Actions, Copado tabanlı CI/CD otomasyonu, Datadog
+        gözlemlenebilirliği ve yapay zekâ ajanı entegrasyonu üzerine üretim deneyimine sahibim.
       - >-
-        İster sıfırdan yeni bir web platformu inşa etmek olsun, ister karmaşık kurumsal mimarileri
-        dönüştürmek; ölçeklenebilir, regülasyonlara uyumlu ve diğer mühendislerin üzerinde keyifle
-        geliştirebileceği sistemler kurmaya odaklanırım.
+        MuleSoft ve Salesforce sertifikalı bir mühendis olarak Node.js, Python, C#, PostgreSQL,
+        MongoDB ve Microsoft Azure üzerindeki backend ve full-stack uzmanlığımı net teknik
+        dokümantasyon, otomatik testler ve güvenilir sistemler arası orkestrasyonla birleştiriyorum.
       - >-
-        Kurumsal mühendisliğin yanı sıra, kişisel yazılım stüdyom Americasoftware çatısı altında bir hobi
-        olarak mobil uygulama mimarisi ve bağımsız ürün geliştirme çalışmaları yürütüyorum. Yakın zamanda
-        koşu kulüpleri için bir iOS mobil uygulaması ve topluluk platformu olan Runapy'yi tasarlayıp yayına aldım.
+        Aynı zamanda 15+ sunucusuz mikroservis ve gerçek zamanlı BLE beacon veri alımıyla Apple App
+        Store’da yayında olan çok kiracılı Runapy platformunun kurucusu ve baş full-stack / bulut
+        mühendisiyim; açık kaynak ApexGuard kütüphanesini geliştiriyor ve Americasoftware çatısı
+        altında bağımsız ürün Ar-Ge çalışmaları yürütüyorum.
 
   languages:
     - name: { en: Turkish, tr: Türkçe }
@@ -93,63 +92,95 @@ main:
     - name: { en: English, tr: İngilizce }
       level: { en: Native, tr: Ana dil seviyesinde }
 
+  education:
+    - degree:
+        en: B.S. Computer Engineering
+        tr: Bilgisayar Mühendisliği (Lisans)
+      institution: Eastern Mediterranean University
+      period: '2018 — 2021'
+      note:
+        en: Previously Girne American University (2017 — 2018)
+        tr: Öncesinde Girne Amerikan Üniversitesi (2017 — 2018)
+
   # Core architecture highlights card in the hero section.
   recordFields:
-    - label: { en: Core Stack, tr: Temel Teknoloji }
-      value: { en: TypeScript · Python · Node.js · SQL, tr: TypeScript · Python · Node.js · SQL }
-    - label: { en: Architecture, tr: Mimari }
+    - label: { en: API & Protocols, tr: API ve Protokoller }
       value:
-        en: Full Stack Apps · REST APIs · Microservices
-        tr: Full Stack Uygulamalar · REST API · Mikroservisler
-    - label: { en: Enterprise CRM, tr: Kurumsal CRM }
+        en: REST · SOAP · Webhooks · Event-Driven
+        tr: REST · SOAP · Webhooks · Event-Driven
+    - label: { en: Security & Identity, tr: Güvenlik ve Kimlik }
       value:
-        en: Salesforce Platform · MuleSoft · Data Cloud
-        tr: Salesforce Platformu · MuleSoft · Data Cloud
-    - label: { en: Cloud & DB, tr: Bulut ve Veritabanı }
+        en: OAuth 2.0 · OIDC / Entra ID · JWT · GDPR
+        tr: OAuth 2.0 · OIDC / Entra ID · JWT · GDPR
+    - label: { en: Integration & Cloud, tr: Entegrasyon ve Bulut }
       value:
-        en: Microsoft Azure · MongoDB · PostgreSQL · Redis
-        tr: Microsoft Azure · MongoDB · PostgreSQL · Redis
+        en: MuleSoft · Salesforce · Azure · Cloudflare · Vercel
+        tr: MuleSoft · Salesforce · Azure · Cloudflare · Vercel
+    - label: { en: Backend & Data, tr: Backend ve Veri }
+      value:
+        en: Node.js · Python · C# · PostgreSQL · MongoDB
+        tr: Node.js · Python · C# · PostgreSQL · MongoDB
 
-  # Core focus areas highlighting versatility across Forward Deployed engineering, AI Agents, and full-stack systems.
+  # Core engineering focus areas highlighting integration, event-driven architecture, security, and AI agents.
   focusAreas:
     - label:
-        en: Forward Deployed & Client Engineering
-        tr: Forward Deployed & Müşteri Odaklı Çözümler
+        en: API-Led Connectivity & Enterprise Integrations
+        tr: API Odaklı Bağlantı ve Kurumsal Entegrasyonlar
       desc:
-        en: High-impact client architecture, rapid zero-to-production delivery, integration bridges
-        tr: Müşteri odaklı kritik mimariler, sıfırdan canlıya hızlı teslimat, entegrasyon köprüleri
+        en: REST/SOAP APIs, Enterprise Integration Patterns, MuleSoft, data transformation & orchestration
+        tr: REST/SOAP API’ler, kurumsal entegrasyon kalıpları, MuleSoft, veri dönüşümü ve orkestrasyon
     - label:
-        en: AI Agents & Autonomous Pipelines
-        tr: Yapay Zekâ Ajanları & Otonom Hatlar
+        en: Event-Driven & Serverless Architecture
+        tr: Olay Güdümlü ve Sunucusuz Mimari
       desc:
-        en: Agentic workflows, tool use, LLM orchestration, async background pipelines
-        tr: Ajan iş akışları, araç kullanımı, LLM orkestrasyonu, asenkron arkaplan hatları
+        en: Webhooks, async messaging, real-time BLE ingestion, multi-tenant serverless microservices
+        tr: Webhook’lar, asenkron mesajlaşma, gerçek zamanlı BLE alımı, çok kiracılı mikroservisler
     - label:
-        en: Full Stack Web & Cloud Systems
-        tr: Full Stack Web & Bulut Sistemleri
+        en: API Security, Identity & Compliance
+        tr: API Güvenliği, Kimlik ve Uyum
       desc:
-        en: TypeScript, Python, Node.js, Next.js, Azure, PostgreSQL, scalable microservices
-        tr: TypeScript, Python, Node.js, Next.js, Azure, PostgreSQL, ölçeklenebilir mikroservisler
+        en: OAuth 2.0 JWT Bearer, Microsoft Entra ID (SSO), RBAC guardrails, GDPR compliance
+        tr: OAuth 2.0 JWT Bearer, Microsoft Entra ID (SSO), rol tabanlı koruma, GDPR uyumu
     - label:
-        en: Enterprise Integrations & APIs
-        tr: Kurumsal Entegrasyonlar & API'ler
+        en: AI Agent Integration, CI/CD & Observability
+        tr: Yapay Zekâ Ajanları, CI/CD ve Gözlemlenebilirlik
       desc:
-        en: OAuth 2.0, REST/GraphQL APIs, Salesforce Platform, MuleSoft, Data Cloud
-        tr: OAuth 2.0, REST/GraphQL API, Salesforce Platformu, MuleSoft, Data Cloud
+        en: Rule-based AI agent workflows, GitHub Actions, Copado, Datadog monitoring & logging
+        tr: Kural tabanlı AI ajan akışları, GitHub Actions, Copado, Datadog izleme ve kayıt yönetimi
 
-  # Hobby & side projects showcasing independent mobile app & product engineering.
+  # Ventures, open-source developer tools, and independent software studio.
   sideProjects:
     title:
-      en: Side Projects & Mobile Applications (Hobby)
-      tr: Yan Projeler & Mobil Uygulamalar (Hobi)
+      en: Ventures, Open Source & Studio
+      tr: Girişimler, Açık Kaynak ve Stüdyo
     description:
       en: >-
-        Outside of my professional enterprise engineering work, I build mobile applications and indie
-        software products as an active passion hobby.
+        Products I have founded, open-source developer tooling, and my independent software
+        workshop.
       tr: >-
-        Kurumsal mühendislik kariyerimin yanı sıra, boş zamanlarımda bir hobi olarak mobil uygulamalar
-        ve bağımsız yazılım ürünleri geliştiriyorum.
+        Kurduğum ürünler, açık kaynak geliştirici araçları ve bağımsız yazılım atölyem.
     items:
+      - name: Runapy
+        url: https://runapyhub.com
+        badge:
+          en: Founder · Multi-Tenant Cloud & Mobile Platform
+          tr: Kurucu · Çok Kiracılı Bulut ve Mobil Platform
+        description:
+          en: >-
+            Multi-tenant running club platform architected on 15+ serverless microservices with
+            real-time BLE beacon check-in ingestion, leaderboard ranking, automated event
+            scheduling, Resend email pipelines, and REST/webhook integrations — live on the Apple
+            App Store.
+          tr: >-
+            15+ sunucusuz mikroservis üzerinde kurgulanan; gerçek zamanlı BLE beacon check-in alımı,
+            liderlik sıralama motoru, otomatik etkinlik planlama, Resend e-posta hatları ve
+            REST/webhook entegrasyonları sunan çok kiracılı platform — Apple App Store’da yayında.
+        tags:
+          - Node.js
+          - Supabase / PostgreSQL
+          - Cloudflare
+          - Vercel
+          - React Native
       - name: ApexGuard
         url: https://github.com/masaner/apex-guard
         badge:
@@ -169,23 +200,6 @@ main:
           - 2GP Package
           - AI Agent Skills
           - Open Source
-      - name: Runapy
-        url: https://runapyhub.com
-        badge:
-          en: iOS Mobile App · Hobby Project
-          tr: iOS Mobil Uygulama · Hobi Projesi
-        description:
-          en: >-
-            My first mobile app — an all-in-one running club management platform and companion iOS
-            application featuring smart pace groups, verified QR check-ins, runner reels, and community events.
-          tr: >-
-            İlk mobil uygulamam — koşu kulüpleri için akıllı tempo grupları, doğrulanmış QR katılımı,
-            koşucu fotoğraf akışları ve topluluk etkinlikleri sunan hepsi bir arada yönetim platformu ve iOS uygulaması.
-        tags:
-          - iOS (Swift)
-          - Mobile Architecture
-          - Next.js
-          - Cloud APIs
       - name: Americasoftware
         url: https://americasoftware.dev
         badge:
@@ -207,27 +221,29 @@ main:
   # Up to 4 headline numbers. {years} is computed automatically.
   stats:
     - value: '{years}+'
-      label: { en: years engineering scalable software, tr: yıllık ölçeklenebilir yazılım deneyimi }
+      label:
+        en: years delivering enterprise integrations & APIs
+        tr: yıllık kurumsal entegrasyon ve API deneyimi
     - value: 1.6M+
       label:
-        en: production records stress-tested & optimized
-        tr: canlı kayıt üzerinde stres testi ve optimizasyon
+        en: production records validated (zero false positives)
+        tr: canlı kayıt sıfır hatalı uyarıyla doğrulandı
     - value: 950+
       label:
-        en: users migrated to real-time communication APIs
-        tr: kullanıcı gerçek zamanlı iletişim API'lerine taşındı
-    - value: '4'
+        en: users migrated to GDPR-compliant B2C APIs
+        tr: kullanıcı GDPR uyumlu B2C API’lerine taşındı
+    - value: 15+
       label:
-        en: countries' engineering teams shipped with
-        tr: farklı ülkede mühendislik ekipleriyle teslimat
+        en: serverless microservices powering Runapy in production
+        tr: sunucusuz mikroservis ile canlıda çalışan Runapy
 
   seo:
     description:
       en: >-
-        Meriç Alper Aşaner is a Senior Full Stack Software Engineer & Integration Architect
-        specializing in TypeScript, Python, REST APIs, cloud databases, OAuth 2.0, and enterprise
-        platforms including Salesforce.
+        Meriç Alper Aşaner is a Senior Integration & API Engineer specializing in REST/SOAP APIs,
+        OAuth 2.0 & Microsoft Entra ID security, event-driven architecture, AI agent integration,
+        MuleSoft, Salesforce, and serverless cloud platforms.
       tr: >-
-        Meriç Alper Aşaner; TypeScript, Python, REST API, bulut veritabanları, OAuth 2.0 ve Salesforce
-        dahil kurumsal platformlar konularında uzman Kıdemli Full Stack Yazılım Mühendisi ve Entegrasyon
-        Mimarısıdır.
+        Meriç Alper Aşaner; REST/SOAP API’ler, OAuth 2.0 ve Microsoft Entra ID güvenliği, olay
+        güdümlü mimari, yapay zekâ ajanı entegrasyonu, MuleSoft, Salesforce ve sunucusuz bulut
+        platformları konularında uzman Kıdemli Entegrasyon ve API Mühendisidir.

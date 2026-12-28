@@ -6,26 +6,33 @@ employment: full-time
 start: 2021-07
 end: 2021-10
 location:
-  en: Eskişehir, Türkiye (on-site)
-  tr: Eskişehir, Türkiye (ofisten)
+  en: Eskişehir, Türkiye
+  tr: Eskişehir, Türkiye
 context:
-  en: Software house.
-  tr: Yazılım evi.
+  en: Software house serving manufacturing clients.
+  tr: Üretim sektörüne hizmet veren yazılım evi.
 highlights:
+  - en: Built full-stack .NET MVC web applications for manufacturing clients.
+    tr: Üretim müşterileri için full-stack .NET MVC web uygulamaları geliştirdim.
   - en: >-
-      Developed a change-tracking and compliance audit-logging system for manufacturing facilities to
-      ensure operational traceability.
+      Developed a manufacturing change-tracking and compliance audit-logging system for operational
+      traceability.
     tr: >-
-      Üretim tesisleri için operasyonel izlenebilirliği sağlayan bir değişiklik takibi ve uyumluluk
-      denetim kaydı sistemi geliştirdim.
+      Operasyonel izlenebilirlik için üretim değişiklik takibi ve uyumluluk denetim kaydı sistemi
+      geliştirdim.
   - en: >-
       Created an automated PDF-generation tool that streamlined technical document production
       workflows.
     tr: >-
-      Teknik doküman üretim süreçlerini hızlandıran otomatik bir PDF oluşturma aracı geliştirdim.
-  - en: Built and maintained relational databases, web applications and server infrastructure.
-    tr: İlişkisel veritabanları, web uygulamaları ve sunucu altyapısı kurup sürdürdüm.
+      Teknik doküman üretim iş akışlarını hızlandıran otomatik bir PDF oluşturma aracı oluşturdum.
+  - en: >-
+      Built and maintained relational databases and server infrastructure supporting the
+      applications.
+    tr: >-
+      Uygulamaları destekleyen ilişkisel veritabanlarını ve sunucu altyapısını kurup sürdürdüm.
 tags:
+  - C#
+  - .NET MVC
   - SQL
-  - JavaScript
-  - Web Apps
+  - Web Applications
+  - PDF Automation

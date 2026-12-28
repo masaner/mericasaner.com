@@ -37,14 +37,14 @@ const trURL = new URL(
   Astro.site || 'https://mericasaner.com',
 );
 
-const siteName = 'Meriç Alper Aşaner — Senior Full Stack Software Engineer';
+const siteName = 'Meriç Alper Aşaner — Senior Integration & API Engineer';
 
 // JSON-LD structured data for Google / recruiters
 const personSchema = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: 'Meriç Alper Aşaner',
-  jobTitle: 'Senior Full Stack Software Engineer & Integration Architect',
+  jobTitle: 'Senior Integration & API Engineer',
   url: 'https://mericasaner.com',
   email: 'mailto:meric@mericasaner.com',
   address: {
@@ -52,24 +52,33 @@ const personSchema = {
     addressLocality: 'Istanbul',
     addressCountry: 'TR',
   },
+  alumniOf: [
+    { '@type': 'CollegeOrUniversity', name: 'Eastern Mediterranean University' },
+    { '@type': 'CollegeOrUniversity', name: 'Girne American University' },
+  ],
   sameAs: ['https://www.linkedin.com/in/meric-asaner/', 'https://github.com/masaner'],
   knowsAbout: [
-    'Full Stack Engineering',
-    'TypeScript',
-    'JavaScript',
-    'Python',
-    'Node.js',
-    'REST APIs',
-    'GraphQL',
-    'OAuth 2.0',
-    'Microsoft Entra ID',
-    'Salesforce Platform',
-    'Apex',
-    'Lightning Web Components',
+    'Enterprise Integrations',
+    'API-Led Connectivity',
+    'REST & SOAP APIs',
+    'Event-Driven Architecture',
+    'Webhooks & Asynchronous Messaging',
+    'OAuth 2.0 & OpenID Connect',
+    'Microsoft Entra ID (SSO)',
+    'API Security & GDPR Compliance',
+    'AI Agent Integration',
     'MuleSoft',
+    'Salesforce Platform',
+    'Node.js',
+    'Python',
+    'C#',
     'PostgreSQL',
     'MongoDB',
-    'CI/CD & DevOps',
+    'Microsoft Azure',
+    'Cloudflare Workers',
+    'CI/CD & GitHub Actions',
+    'Copado',
+    'Datadog',
   ],
 };
 ---

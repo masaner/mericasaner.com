@@ -6,6 +6,7 @@ import ExperienceTimeline from './ExperienceTimeline.astro';
 import ProjectsList from './ProjectsList.astro';
 import CertificationsGrid from './CertificationsGrid.astro';
 import SkillsGrid from './SkillsGrid.astro';
+import EducationSection from './EducationSection.astro';
 import ContactSection from './ContactSection.astro';
 
 interface Props {
@@ -99,6 +100,11 @@ const skills = await getCollection('skills');
               {t('nav.skills')}
             </a>
           </li>
+          <li>
+            <a href="#education" class="jump-pill">
+              {t('nav.education')}
+            </a>
+          </li>
         </ul>
       </nav>
     </div>
@@ -109,6 +115,7 @@ const skills = await getCollection('skills');
 <ProjectsList projects={projects} lang={lang} />
 <CertificationsGrid certifications={certifications} lang={lang} />
 <SkillsGrid skills={skills} lang={lang} />
+<EducationSection profile={profile} lang={lang} />
 <ContactSection profile={profile} lang={lang} />
 
 <style>

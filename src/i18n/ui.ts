@@ -13,6 +13,7 @@ export const ui = {
     'nav.projects': 'Case Studies',
     'nav.certifications': 'Certifications',
     'nav.skills': 'Skills',
+    'nav.education': 'Education',
     'nav.about': 'About',
     'nav.contact': 'Contact',
     'nav.resume': 'Resume',
@@ -25,43 +26,47 @@ export const ui = {
     'hero.cta.work': 'View Case Studies',
     'hero.cta.resume': 'View Full Resume',
     'hero.cta.blog': 'Engineering Blog',
-    'hero.record.title': 'FULL STACK ARCHITECTURE · HIGHLIGHTS',
-    'hero.focus.label': 'Engineering Capabilities & Focus',
+    'hero.record.title': 'INTEGRATION & API ARCHITECTURE · HIGHLIGHTS',
+    'hero.focus.label': 'Core Integration & Engineering Focus',
 
-    // Side Projects / Hobby
-    'about.sideProjects.title': 'Side Projects & Mobile Apps',
-    'about.sideProjects.badge': 'Hobby & Indie Builder',
+    // Side Projects / Ventures
+    'about.sideProjects.title': 'Ventures, Open Source & Studio',
+    'about.sideProjects.badge': 'Founder & Open Source',
     'about.sideProjects.visit': 'Visit',
 
     // Section Titles & Subtitles
     'section.experience.eyebrow': '01 · Experience',
     'section.experience.title': 'Career & Impact',
     'section.experience.sub':
-      'Architecting resilient full-stack systems, enterprise APIs, and scalable automations across high-growth European tech.',
+      'Designing scalable enterprise integrations, API platforms, event-driven backends, and cloud systems across Europe and Turkey.',
     'section.projects.eyebrow': '02 · Selected Work',
     'section.projects.title': 'Featured Case Studies',
     'section.projects.sub':
-      'Deep dives into full-stack architecture, platform optimization, and measurable engineering outcomes.',
+      'Deep dives into API-led integrations, serverless microservices, event-driven pipelines, and measurable engineering outcomes.',
     'section.certifications.eyebrow': '03 · Credentials',
     'section.certifications.title': 'Licenses & Certifications',
     'section.certifications.sub':
-      'Verified platform credentials and continuous software engineering specializations.',
+      'Verified MuleSoft, Salesforce, and CI/CD credentials backing hands-on enterprise integration delivery.',
     'section.skills.eyebrow': '04 · Stack',
     'section.skills.title': 'Technical Skills & Ecosystem',
     'section.skills.sub':
-      'Full-stack tools, languages, cloud platforms, and enterprise systems I work with daily.',
-    'section.about.eyebrow': '05 · Profile',
+      'API protocols, integration patterns, security standards, cloud platforms, databases, and observability tools I work with daily.',
+    'section.education.eyebrow': '05 · Education',
+    'section.education.title': 'Education',
+    'section.education.sub': 'Academic foundation in computer engineering.',
+    'section.about.eyebrow': '06 · Profile',
     'section.about.title': 'About Me',
-    'section.contact.eyebrow': '06 · Connect',
+    'section.contact.eyebrow': '07 · Connect',
     'section.contact.title': 'Let’s build something reliable together.',
     'section.contact.sub':
-      'Whether you are looking for a Senior Full Stack Engineer, have an integration challenge, or want to discuss scalable architecture.',
+      'Whether you are looking for a Senior Integration & API Engineer, have a complex systems integration challenge, or want to discuss event-driven cloud architecture.',
 
     // Common labels
     'common.present': 'Present',
     'common.fulltime': 'Full-time',
     'common.contract': 'Contract',
     'common.internship': 'Internship',
+    'common.founder': 'Founder',
     'common.viewCredential': 'Verify Credential',
     'common.challenge': 'The Challenge',
     'common.contribution': 'What I Built',
@@ -115,7 +120,7 @@ export const ui = {
     'resume.eyebrow': 'Curriculum Vitae · Engineering Track Record',
     'resume.title': 'Resume & Case Studies',
     'resume.sub':
-      'Full-stack software engineering experience, enterprise Salesforce & MuleSoft architecture, featured case studies, and verified credentials.',
+      'Senior Integration & API Engineer track record — REST/SOAP APIs, OAuth 2.0 & API security, event-driven & AI agent integrations, featured case studies, and verified credentials.',
     'resume.jumpLabel': 'Jump to section',
   },
   tr: {
@@ -124,6 +129,7 @@ export const ui = {
     'nav.projects': 'Örnek Projeler',
     'nav.certifications': 'Sertifikalar',
     'nav.skills': 'Yetenekler',
+    'nav.education': 'Eğitim',
     'nav.about': 'Hakkımda',
     'nav.contact': 'İletişim',
     'nav.resume': 'Özgeçmiş',
@@ -136,43 +142,47 @@ export const ui = {
     'hero.cta.work': 'Projeleri İncele',
     'hero.cta.resume': 'Özgeçmişi İncele',
     'hero.cta.blog': 'Mühendislik Blogu',
-    'hero.record.title': 'FULL STACK MİMARİ · AYRINTILAR',
-    'hero.focus.label': 'Mühendislik Yetkinlikleri & Odak Alanları',
+    'hero.record.title': 'ENTEGRASYON VE API MİMARİSİ · ÖNE ÇIKANLAR',
+    'hero.focus.label': 'Temel Entegrasyon ve Mühendislik Odağı',
 
-    // Side Projects / Hobby
-    'about.sideProjects.title': 'Yan Projeler & Mobil Uygulamalar',
-    'about.sideProjects.badge': 'Hobi & Bağımsız Geliştirici',
+    // Side Projects / Ventures
+    'about.sideProjects.title': 'Girişimler, Açık Kaynak ve Stüdyo',
+    'about.sideProjects.badge': 'Kurucu & Açık Kaynak',
     'about.sideProjects.visit': 'İncele',
 
     // Section Titles & Subtitles
     'section.experience.eyebrow': '01 · Deneyim',
     'section.experience.title': 'Kariyer ve Başarılar',
     'section.experience.sub':
-      'Avrupa ve Türkiye odaklı teknoloji ekiplerinde dayanıklı full stack sistemler, kurumsal API ve otomasyon mimarileri.',
+      'Avrupa ve Türkiye genelinde ölçeklenebilir kurumsal entegrasyonlar, API platformları, olay güdümlü backend ve bulut sistemleri.',
     'section.projects.eyebrow': '02 · Seçilmiş İşler',
     'section.projects.title': 'Örnek Vaka Analizleri',
     'section.projects.sub':
-      'Full stack mimari, platform optimizasyonu ve somut mühendislik çıktıları üzerine detaylı çalışmalar.',
+      'API odaklı entegrasyonlar, sunucusuz mikroservisler, olay güdümlü veri hatları ve somut mühendislik çıktıları.',
     'section.certifications.eyebrow': '03 · Yetkinlikler',
     'section.certifications.title': 'Lisanslar ve Sertifikalar',
     'section.certifications.sub':
-      'Doğrulanmış platform sertifikaları ve sürekli yazılım mühendisliği uzmanlıkları.',
+      'Kurumsal entegrasyon deneyimini destekleyen doğrulanmış MuleSoft, Salesforce ve CI/CD sertifikaları.',
     'section.skills.eyebrow': '04 · Teknoloji Seti',
     'section.skills.title': 'Teknik Yetenekler ve Ekosistem',
     'section.skills.sub':
-      'Günlük çalışmalarımda kullandığım full stack araçlar, diller, bulut platformları ve kurumsal sistemler.',
-    'section.about.eyebrow': '05 · Profil',
+      'Günlük projelerimde kullandığım API protokolleri, entegrasyon kalıpları, güvenlik standartları, bulut platformları ve izleme araçları.',
+    'section.education.eyebrow': '05 · Eğitim',
+    'section.education.title': 'Eğitim',
+    'section.education.sub': 'Bilgisayar mühendisliği akademik temeli.',
+    'section.about.eyebrow': '06 · Profil',
     'section.about.title': 'Hakkımda',
-    'section.contact.eyebrow': '06 · İletişim',
+    'section.contact.eyebrow': '07 · İletişim',
     'section.contact.title': 'Birlikte güvenilir sistemler kuralım.',
     'section.contact.sub':
-      'Kıdemli bir Full Stack yazılım mühendisi arayışındaysanız, entegrasyon projeniz varsa ya da ölçeklenebilir sistem mimarisi üzerine konuşmak isterseniz bana her zaman ulaşabilirsiniz.',
+      'Kıdemli bir Entegrasyon ve API Mühendisi arıyorsanız, karmaşık bir sistem entegrasyonu projeniz varsa ya da olay güdümlü bulut mimarisi üzerine konuşmak isterseniz bana her zaman ulaşabilirsiniz.',
 
     // Common labels
     'common.present': 'Günümüz',
     'common.fulltime': 'Tam zamanlı',
     'common.contract': 'Sözleşmeli',
     'common.internship': 'Staj',
+    'common.founder': 'Kurucu',
     'common.viewCredential': 'Sertifikayı Doğrula',
     'common.challenge': 'Problem / Zorluk',
     'common.contribution': 'Yaptığım Çalışma',
@@ -226,7 +236,7 @@ export const ui = {
     'resume.eyebrow': 'Özgeçmiş · Mühendislik Kariyeri',
     'resume.title': 'Özgeçmiş ve Vaka Analizleri',
     'resume.sub':
-      'Full-stack yazılım mühendisliği deneyimim, kurumsal Salesforce ve MuleSoft mimarileri, vaka analizleri ve doğrulanmış sertifikalarım.',
+      'Kıdemli Entegrasyon ve API Mühendisi kariyer özeti — REST/SOAP API’ler, OAuth 2.0 ve API güvenliği, olay güdümlü ve yapay zekâ ajanı entegrasyonları, vaka analizleri ve doğrulanmış sertifikalar.',
     'resume.jumpLabel': 'Bölüme git',
   },
 } as const;

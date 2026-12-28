@@ -49,6 +49,22 @@ const t = useTranslations(lang);
               {lang === 'tr' ? 'Tamamen uzaktan (Remote)' : 'Available Remote worldwide'}
             </p>
           </div>
+
+          <!-- Education -->
+          {profile.education && profile.education.length > 0 && (
+            <div class="sidebar-box">
+              <h3 class="sidebar-title">{t('section.education.title')}</h3>
+              <ul class="sidebar-list sidebar-education-list">
+                {profile.education.map((edu) => (
+                  <li class="sidebar-education-item">
+                    <span class="item-name">{edu.degree[lang]}</span>
+                    <span class="sidebar-text">{edu.institution}</span>
+                    <span class="badge sidebar-period-badge">{edu.period}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </div>
       </div>
 
@@ -224,6 +240,23 @@ const t = useTranslations(lang);
     font-size: 0.9375rem;
     color: var(--text-secondary);
     line-height: 1.5;
+  }
+
+  .sidebar-education-list {
+    gap: 0.75rem;
+  }
+
+  .sidebar-education-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+    font-size: 0.9375rem;
+  }
+
+  .sidebar-period-badge {
+    margin-top: 0.15rem;
+    font-size: 0.75rem;
   }
 
   /* Side Projects & Mobile Applications Showcase */
